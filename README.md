@@ -2,7 +2,7 @@
 
 ## URL:
 
-https://miltoncoronado.github.io/Todo_list/
+https://miltoncoronado.github.io/todo-list/
 
 ## Overview
 
